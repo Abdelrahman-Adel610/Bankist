@@ -28,7 +28,7 @@ An interactive js bank application
   
 ## 🔴 Notes
 We used hardcoded bank accounts date (simulating data coming from real bank API).
-The userName is the first letter of each name in the user's full Name (Abdelrahman Adel===>AA).
+The userName is the first letter of each name in the user's full Name (Rene Sotelo===>AA).
 
 
 ![image (2)](https://github.com/user-attachments/assets/99453700-4265-482e-992f-0e10c1ff1a26)
@@ -61,7 +61,7 @@ The userName is the first letter of each name in the user's full Name (Abdelrahm
 
 ## Usage
 
-1. Login using one of the following accounts (USRE:js   PIN:1111)      (USRE:jd   PIN:2222)
+1. Login using one of the following accounts (USRE:rs   PIN:1111)      (USRE:jd   PIN:2222)
 2. now you see the account movements, balance, summary and controlling center.
 3. you can do any action (transfer to / loan / close the account)
 
